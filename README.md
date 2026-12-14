@@ -74,13 +74,13 @@ When deploying the dashboard separately (e.g., Streamlit Cloud):
 
 ```bash
 # Point to your cloud backend
-API_URL=https://your-backend-url.com streamlit run dashboard.py
+API_URL=http://localhost:8000 streamlit run dashboard.py
 ```
 
 Or set in Streamlit Cloud secrets:
 ```toml
 # .streamlit/secrets.toml
-API_URL = "https://your-backend-url.com"
+API_URL = "http://localhost:8000"
 ```
 
 ## API Endpoints
